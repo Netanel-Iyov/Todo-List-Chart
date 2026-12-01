@@ -68,9 +68,6 @@ db:
       image: mongo:7.0.0
       containerPort: 27017
     volumes:
-      pv:
-        name: # Persistent volume name
-        hostPath: # Host's path for PV storage
       pvc:
         name: # Persistent Volume Claim name
       dbStorage:
